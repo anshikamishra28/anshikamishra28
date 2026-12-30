@@ -58,37 +58,6 @@ Currently learning, building, and turning ideas into practical applications. �
 
 ---
 
-## 🚀 Featured Projects
-
-### 🛡️ SafeLensAI
-**Women Safety Application | Next.js | TypeScript | FastAPI**
-
-- Developed a safety-focused application using modern frontend and backend technologies.
-- Integrated real-world services including OpenStreetMap, Nominatim, Open-Meteo and Overpass.
-- Focused on location-aware information and practical safety features.
-- Worked on backend testing and browser-based end-to-end testing.
-
-### 📊 MarketScoutAI
-**Agentic Web Scraper & Market Intelligence Agent | Python | FastAPI**
-
-- Building an agentic application for automated web data collection and market intelligence.
-- Exploring structured information extraction and automated research workflows.
-- Working with web scraping and API-based backend development.
-
----
-
-## 🤖 Exploring Generative AI
-
-Currently expanding my knowledge of Generative AI and AI-powered application development.
-
-- Learning Python for AI development.
-- Exploring Google's GenAI ecosystem.
-- Learning about LLMs, AI agents and agentic workflows.
-- Building practical AI-powered projects.
-- Exploring the integration of AI with full-stack applications.
-
----
-
 ## 📊 GitHub Statistics
 
 <div align="center">
