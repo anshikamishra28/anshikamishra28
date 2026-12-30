@@ -60,15 +60,11 @@ Currently learning, building, and turning ideas into practical applications. ðŸš
 
 ## ðŸ“Š GitHub Statistics
 
-<div align="center">
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=anshikamishra28&show_icons=true&theme=tokyonight&hide_border=true)
 
-<img src="https://github-readme-stats.vercel.app/api?username=anshikamishra28&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=anshikamishra28&layout=compact&theme=tokyonight&hide_border=true)
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anshikamishra28&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-
-<img src="https://streak-stats.demolab.com?user=anshikamishra28&theme=tokyonight&hide_border=true" height="165" />
-
-</div>
+![GitHub Streak](https://streak-stats.demolab.com?user=anshikamishra28&theme=tokyonight&hide_border=true)
 
 ---
 
